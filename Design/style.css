@@ -1,0 +1,185 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #003580;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* NAV BUTTONS */
+.nav-buttons a {
+    background: white;
+    color: #003580;
+    padding: 6px 12px;
+    margin-left: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* HERO CONTAINER */
+.hero-home {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* FULL IMAGE */
+.hero-img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;   /* 🔥 makes it full screen */
+}
+
+/* TEXT ON IMAGE */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #003580;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+.room-container {
+    padding: 20px;
+}
+
+.block-title {
+    margin-top: 30px;
+    color: #003580;
+}
+
+.block-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.room-card {
+    width: 220px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.room-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.booked {
+    color: red;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #0071c2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn.disabled {
+    background: gray;
+}
+/* BACKGROUND */
+/* BACKGROUND */
+.auth-body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+/* CENTER EVERYTHING */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD STYLE */
+.auth-card {
+    background: #fff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.auth-card h2 {
+    margin-bottom: 10px;
+}
+
+/* SUB TEXT */
+.sub-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* LABEL */
+.auth-card label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/* INPUT */
+.auth-card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* BUTTON HOVER */
+.auth-card button:hover {
+    background: #0f5dc2;
+}
